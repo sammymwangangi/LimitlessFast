@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "LimitlessFast",
+    "slug": "limitlessfast",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/limitlessfast.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.limitlessfast.app",
+      "buildNumber": "2"
+    },
+    "android": {
+      "package": "com.limitlessfast.app",
+      "versionCode": 2,
+      "allowBackup": false,
+      "permissions": ["android.permission.SCHEDULE_EXACT_ALARM"]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#005C55"
+        }
+      ]
+    ]
+  }
+}
